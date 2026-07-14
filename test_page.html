@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Web Source Inspector Test Sayfası</title>
+
+    <!-- Haricî JavaScript dosyası testi -->
+    <script src="/static/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Bu normal bir HTML yorumudur -->
+
+    <!--
+        TODO:
+        /admin panelini yayına çıkmadan önce kaldır.
+    -->
+
+    <!--
+        Test credentials:
+        username=admin
+        password=test123
+    -->
+
+    <h1>Web Source Inspector</h1>
+
+    <p>
+        Bu sayfa Web Source Inspector projesini
+        test etmek amacıyla hazırlanmıştır.
+    </p>
+
+    <form action="/login" method="post">
+
+        <label for="username">
+            Kullanıcı adı:
+        </label>
+
+        <input
+            type="text"
+            id="username"
+            name="username"
+        >
+
+        <br><br>
+
+        <label for="password">
+            Şifre:
+        </label>
+
+        <input
+            type="password"
+            id="password"
+            name="password"
+        >
+
+        <!-- Hidden input testi -->
+        <input
+            type="hidden"
+            name="csrf_token"
+            value="demo-token-123456"
+        >
+
+        <input
+            type="hidden"
+            name="role"
+            value="admin"
+        >
+
+        <br><br>
+
+        <button type="submit">
+            Giriş Yap
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h2>Bağlantılar</h2>
+
+    <a href="/admin">
+        Admin Paneli
+    </a>
+
+    <br>
+
+    <a href="/api/users">
+        Kullanıcı API Adresi
+    </a>
+
+    <br>
+
+    <a href="https://example.com">
+        Example Domain
+    </a>
+
+    <hr>
+
+    <h2>Resimler</h2>
+
+    <img
+        src="/images/logo.png"
+        alt="Demo logo"
+    >
+
+    <img
+        src="/images/profile.jpg"
+        alt="Demo profil resmi"
+    >
+
+    <script>
+        // Hassas kelime tarama testi
+        const api_key = "DEMO_API_KEY_123456";
+        const secret = "demo-secret-value";
+
+        document.getElementById("username").value = "demo-user";
+    </script>
+
+</body>
+
+</html>
